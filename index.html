@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            text-align: center;
+        }
+    input[type="button"]{
+        width: 100%;
+        height: 100%;
+        color: blue;
+    }
+    input[type="text"]{
+        color: green;
+    }
+    table{
+        margin: 0px 0px 0px 658px;
+    }
+    th{
+        padding: 7px;
+    }
+    /* h4{
+        margin-left: 562px;
+    } */
+</style>
+</head>
+
+<body>
+    
+
+
+    <table border="2">
+        <tr>
+            <th colspan="4"><input type="text" id="a" placeholder="Answer show here/.."></th>
+        </tr>
+        <tr>
+            <th><input type="button" value="(" onclick="pick(`)(`)"></th>
+            <th><input type="button" value=")" onclick="pick(`)(`)"></th>
+            <th><input type="button" value="%" onclick="pick(`%`)"></th>
+            <th><input type="button" value="C" onclick="clr()"></th>
+        </tr>
+        <tr>
+            <th><input type="button" value="1" onclick="pick(1)"></th>
+            <th><input type="button" value="2" onclick="pick(2)"></th>
+            <th><input type="button" value="3" onclick="pick(3)"></th>
+            <th><input type="button" value="/" onclick="pick(`/`)"></th>
+            
+            
+        </tr>
+        <tr>
+            <th><input type="button" value="4" onclick="pick(4)"></th>
+            <th><input type="button" value="5" onclick="pick(5)"></th>
+            <th><input type="button" value="6" onclick="pick(6)"></th>
+            <th><input type="button" value="-" onclick="pick(`-`)"></th>
+        </tr>
+        <tr>
+            <th><input type="button" value="7" onclick="pick(7)"></th>
+            <th><input type="button" value="8" onclick="pick(8)"></th>
+            <th><input type="button" value="9" onclick="pick(9)"></th>
+            <th><input type="button" value="+" onclick="pick(`+`)"></th>
+        </tr>
+        <tr>
+            <th><input type="button" value="." onclick="pick(`.`)"></th>
+            <th><input type="button" value="0" onclick="pick(0)"></th>
+            <th><input type="button" value="=" onclick="solve(`=`)"></th>
+            <th><input type="button" value="*" onclick="pick(`*`)"></th>
+        </tr>
+        <!-- <tr>
+            <th colspan="4"><input type="text" id="b" placeholder="Answer show here/.."></th>
+        </tr> -->
+    </table>
+
+
+    <h4><b><i><u>MADE BY : AHMAD RAZA</u></i></b></h4>
+
+    <script>
+
+        function pick(val){
+ var one  =   document.getElementById("a").value +=val;
+
+}
+    
+    function clr(){
+      var two =   document.getElementById("a").value = "";
+
+    }
+    function solve(){
+        var num1 =  document.getElementById("a").value;
+        var num2 = eval(num1);
+        document.getElementById("a").value=num2;
+
+    }
+        //      function solve(){
+        //     var x = document.getElementById("b").value;
+        //     try {
+        //         var y = eval(x);
+        //         document.getElementById("b").value = y;
+        //     } catch(e) {
+        //         document.getElementById("b").value = "Error";
+        //     }
+        // }
+
+    </script>
+</body>
+</html>
